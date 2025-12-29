@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 400;
+  height: 100vh;
+  color: #cbd5e1;
+  background-image: linear-gradient(to top left, #1e293b 0%, #0f172a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* LAYOUT */
+main {
+  position: relative;
+  width: 100rem;
+  height: 60rem;
+  background-color: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 3rem 6rem rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+}
+
+/* PLAYER SECTIONS */
+.player {
+  flex: 50%;
+  padding: 9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.8s ease;
+  background-color: rgba(30, 41, 59, 0.4);
+}
+
+.player--active {
+  background-color: rgba(51, 65, 85, 0.6);
+}
+
+.player--active .name {
+  font-weight: 600;
+  color: #e9d5ff;
+}
+
+.player--active .score {
+  color: #c4b5fd;
+}
+
+/* ELEMENTS */
+.name {
+  font-size: 4.2rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 2rem;
+  color: #a5b4fc;
+}
+
+.score {
+  font-size: 8.5rem;
+  font-weight: 300;
+  color: #a7f3d0;
+  margin-bottom: auto;
+}
+
+.current {
+  background-color: rgba(167, 243, 208, 0.25);
+  border: 2px solid #86efac;
+  opacity: 0.9;
+  border-radius: 16px;
+  color: #d1fae5;
+  width: 70%;
+  padding: 3rem;
+  text-align: center;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
+  transition: all 0.6s ease;
+}
+
+.current-label {
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: #86efac;
+}
+
+.current-score {
+  font-size: 4rem;
+  font-weight: 500;
+  color: #ecfdf5;
+}
+
+/* BUTTONS */
+.btn {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #e2e8f0;
+  background-color: rgba(51, 65, 85, 0.7);
+  border: none;
+  font-family: inherit;
+  font-size: 2rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 1.2rem 3.5rem;
+  border-radius: 50rem;
+  box-shadow: 0 1.5rem 3rem rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(12px);
+  transition: all 0.3s ease;
+}
+
+.btn::first-letter {
+  font-size: 2.8rem;
+  margin-right: 0.8rem;
+}
+
+.btn:hover {
+  background-color: rgba(139, 92, 246, 0.4);
+  transform: translate(-50%, -4px);
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.25);
+}
+
+.btn:active {
+  transform: translate(-50%, 0);
+}
+
+.btn--new {
+  top: 4rem;
+}
+.btn--roll {
+  top: 39.3rem;
+}
+.btn--hold {
+  top: 46.5rem;
+}
+
+.btn:focus {
+  outline: none;
+}
+
+/* DICE */
+.dice {
+  position: absolute;
+  left: 50%;
+  top: 16.5rem;
+  transform: translateX(-50%);
+  height: 11rem;
+  border-radius: 16px;
+  box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.3);
+  background-color: #fff;
+}
+
+/* WINNER */
+.player--winner {
+  background-color: rgba(109, 40, 217, 0.5);
+}
+
+.player--winner .name,
+.player--winner .score {
+  color: #fde68a;
+  font-weight: 600;
+}
+
+.hidden {
+  display: none;
+}
